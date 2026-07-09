@@ -20,18 +20,19 @@ interface Experience {
     | "internship"
     | "freelance"
     | "project"
-    | "training";
+    | "training"
+    | "student activity";
 }
 
 const aiExperiences: Experience[] = [
   {
     role: "ML Platforms Summer Training",
     company: "Cairo University - Computer Engineering Department",
-    location: "Cairo, Egypt",
+    location: "Giza, Egypt",
     period: "2024",
     description: [
       "Covered Python, Supervised & Unsupervised Learning, ML Pipelines, CNNs",
-      "Worked with TensorFlow, Keras, and PyTorch frameworks. Explored hyperparameter tuning and cloud-based model training",
+      "Worked with TensorFlow and PyTorch frameworks. Explored hyperparameter tuning and cloud-based model training",
     ],
     technologies: [],
     type: "training",
@@ -39,33 +40,23 @@ const aiExperiences: Experience[] = [
 ];
 
 const webExperiences: Experience[] = [
-  {
-    role: "Full Stack Web Development Training",
-    company: "Cairo University - Computer Engineering Department",
-    location: "Cairo, Egypt",
-    period: "2023",
-    description: [
-      "Built secure, responsive web applications using HTML, CSS, JavaScript, TypeScript, React, Node.js, Express.js, and MongoDB",
-      "Focused on API integration, authentication/authorization, and collaborative development",
-      "Strengthened technical proficiency across full-stack development",
-    ],
-    technologies: [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "TypeScript",
-      "React",
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "REST APIs",
-    ],
-    type: "training",
-  },
-  {
+    {
+      role: "Back-End Developer",
+      company: "Technical Center for Career Development (TCCD)",
+      location: "Giza, Egypt",
+      period: "2025 - 2026",
+      description: [
+        "Developed and deployed a full-stack website using .NET and PostgreSQL, implementing RESTful APIs following Clean Architecture principles.",
+        "Built a platform for student profiles/CV management and event organization (talks, job fairs) with sponsor/company participation features.",
+        "Built a HR system for enabling HR staff and board members to record attendance via QR code scanning, ensuring secure, efficient, and streamlined tracking.",
+      ],
+      technologies: [],
+      type: "student activity",
+    },
+    {
     role: "Java Backend Internship",
     company: "NTG Clarity",
-    location: "Cairo, Egypt",
+    location: "Giza, Egypt",
     period: "2025",
     description: [
       "Developed backend services using Java and Spring Boot.",
@@ -85,7 +76,30 @@ const webExperiences: Experience[] = [
       "REST APIs",
     ],
     type: "internship",
-  }
+  },
+  {
+    role: "Full Stack Web Development Training",
+    company: "Cairo University - Computer Engineering Department",
+    location: "Giza, Egypt",
+    period: "2023",
+    description: [
+      "Built secure, responsive web applications using HTML, CSS, JavaScript, TypeScript, React, Node.js, Express.js, and MongoDB",
+      "Focused on API integration, authentication/authorization, and collaborative development",
+      "Strengthened technical proficiency across full-stack development",
+    ],
+    technologies: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "REST APIs",
+    ],
+    type: "training",
+  },
 ];
 
 const Experience = () => {
@@ -260,7 +274,7 @@ const Experience = () => {
             <div className="text-gray-400">Projects Completed</div>
           </div>
           <div className="text-center">
-            <div className="text-3xl font-bold text-secondary mb-2">2+</div>
+            <div className="text-3xl font-bold text-secondary mb-2">3+</div>
             <div className="text-gray-400">Years Learning</div>
           </div>
           <div className="text-center">

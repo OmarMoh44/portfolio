@@ -24,6 +24,25 @@ interface Project {
 
 const aiProjects: Project[] = [
   {
+    title: "VidSeek - video search engine",
+    description:
+      "Built a system to transform unstructured video content into searchable semantic representations. "+
+      "It processes the video to extract audio, transcribe it into text, and generate embeddings for semantic search. The system allows users to search for specific content within videos using natural language queries. "+
+      "It also processes the video frames to extract visual features, enabling multimodal search capabilities.",
+    image: getImagePath("/vidseek.png"),
+    technologies: [
+      "Python",
+      "scikit-learn",
+      "Pytorch",
+      "NumPy",
+      "React",
+      "FastAPI",
+    ],
+    github:
+      "https://github.com/team-ronix/vidseek",
+    live: "#",
+  },
+  {
     title: "Voice-based Age & Gender Classification System",
     description:
       "Developed a system that processes audio recordings to classify speakers into four demographic categories (male/female, young/old). Designed and implemented a complete machine learning pipeline, including audio preprocessing, feature extraction (MFCCs, formants, pitch, spectral features), feature selection, and model training using techniques like SMOTE and cross-validation.",
@@ -40,6 +59,69 @@ const aiProjects: Project[] = [
     ],
     github:
       "https://github.com/OmarMoh44/Voice_Age-Gender_Classification_System",
+    live: "#",
+  },
+  {
+    title: "Loan Guard",
+    description:
+      "Built a machine learning-based system to predict loan approval and default risk. The system includes data preprocessing, feature engineering, model training, and evaluation. "+
+      "It provides insights into the factors influencing loan decisions and helps financial institutions make informed lending choices.",
+    image: getImagePath("/loan guard.png"),
+    technologies: [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "scikit-learn",
+      "MLflow",
+      "PyTest",
+    ],
+    github: "https://github.com/team-ronix/LoanGuard",
+    live: "#",
+  },
+  {
+    title: "Arabic Text Diacritization",
+    description:
+      "Developed a system for diacritizing Arabic text, improving readability and searchability. The system includes data preprocessing, feature extraction, and model training using deep learning techniques.",
+    image: getImagePath("/arabic-text-diacritization.png"),
+    technologies: [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "scikit-learn",
+      "NLP",
+      "TensorFlow",
+    ],
+    github: "https://github.com/team-ronix/Arabic-Text-Diacritization",
+    live: "#",
+  },
+  {
+    title: "Diabetes Readmission Prediction",
+    description:
+      "Developed a machine learning-based system to predict diabetes readmission risk. The system includes data preprocessing, feature engineering, model training, and evaluation.",
+    image: getImagePath("/diabetes-readmission-prediction.png"),
+    technologies: [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "scikit-learn",
+      "great_expectations",
+    ],
+    github: "https://github.com/team-ronix/diabetes-readmission-prediction",
+    live: "#",
+  },
+  {
+    title: "NYC Parking Violations",
+    description:
+      "A data analytics project that explores NYC parking violation records to identify trends, geographic patterns, and enforcement insights through data cleaning, exploratory analysis, and interactive visualizations.",
+    image: getImagePath("/nyc-parking-violations.png"),
+    technologies: [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "scikit-learn",
+      "pyspark",
+    ],
+    github: "https://github.com/team-ronix/NYC-Violation-Tickets-Analysis",
     live: "#",
   },
   {
@@ -78,12 +160,22 @@ const aiProjects: Project[] = [
 
 const cppProjects: Project[] = [
   {
+    title: "CPP Compiler",
+    description:
+      "Implemented lexical analysis, parsing, and scoped symbol table management with semantic checks for types, scope, and functions. "+
+      "Generated intermediate representation (quadruples) supporting expressions, assignments, control flow, and core language features including conditionals, loops, switch/case, and functions.",
+    image: getImagePath("/cpp-compiler.png"),
+    technologies: ["C++", "Lexical Analysis", "Syntax Parsing", "Code Generation"],
+    github: "https://github.com/team-ronix/CPP_Compiler",
+    live: "#",
+  },
+  {
     title: "Process Scheduler",
     description:
       "Developed C++ multiprocessor scheduling simulator implementing FCFS, SJF, and Round Robin algorithms with work stealing load balancing (40% threshold). Built intelligent process migration system using RTF/MaxW metrics and SIGKILL signal processing for dynamic system control.",
     image: "https://tse4.mm.bing.net/th/id/OIP.NhCZDcOyTfV7zPQ4Uc5HKgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3",
     technologies: ["C++", "Data Structures", "OOP", "Algorithm Design", "System Simulation"],
-    github: "https://github.com/omarmuhamed123/process_scheduler",
+    github: "https://github.com/OmarMoh44/process_scheduler",
     live: "#",
   },
   {
@@ -99,7 +191,7 @@ const cppProjects: Project[] = [
     description: "Developed a C++ educational application combining drawing tools with interactive learning games. Implemented comprehensive shape management system with 5+ geometric figures and color manipulation.",
     image: "https://tse2.mm.bing.net/th/id/OIP.aQcZKuPcbYsStMJX7csLTgHaCO?rs=1&pid=ImgDetMain&o=7&rm=3",
     technologies: ["C++", "CMU Graphics Library", "OOP", "Event-Driven Programming"],
-    github: "https://github.com/omarmuhamed123/paints_for_kids",
+    github: "https://github.com/OmarMoh44/paints_for_kids",
     live: "#",
   },
   {
@@ -128,9 +220,9 @@ const hardwareProjects: Project[] = [
     title: "Encryption Decryption",
     description:
       "Implemented a hardware-based encryption and decryption system using Verilog HDL on an FPGA board. The system utilizes the AES (Advanced Encryption Standard) algorithm to securely encrypt and decrypt data, ensuring confidentiality and integrity during transmission.",
-    image: "https://tse4.mm.bing.net/th/id/OIP.nISBqOryF6CiU9o6jHIxUQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+    image: "https://i.pinimg.com/originals/ef/15/16/ef151614773be701c00062a48b1b2691.jpg",
     technologies: ["Verilog HDL", "FPGA Development", "Cryptography", "Hardware Simulation"],
-    github: "https://github.com/omarmuhamed123/encryption_decryption",
+    github: "https://github.com/OmarMoh44/encryption_decryption",
     live: "#",
   }
 ];
@@ -245,9 +337,26 @@ const webProjects: Project[] = [
   }
 ];
 
+const systemsInfrastructureProjects: Project[] = [
+  {
+    title: "Semantic Search Engine with Vectorized Databases",
+    description:
+      "Built a semantic search engine using transformer-based embeddings and vector databases to enable fast, context-aware retrieval of relevant documents.",
+    image: getImagePath("/semantic-search-engine.png"),
+    technologies: [
+      "Python",
+      "scikit-learn",
+      "NumPy",
+    ],
+    github:
+      "https://github.com/team-ronix/semantic-search-engine-with-vectorized-databases",
+    live: "#",
+  },
+]
+
 
 const Projects = () => {
-  const [activeCategory, setActiveCategory] = useState<"web" | "ai" | "c/c++" | "assembly" | "hardware">(
+  const [activeCategory, setActiveCategory] = useState<"web" | "ai" | "c/c++" | "assembly" | "hardware" | "systems-infrastructure">(
     "web"
   );
   let projects = [];
@@ -266,6 +375,9 @@ const Projects = () => {
       break;
     case "hardware":
       projects = hardwareProjects;
+      break;
+    case "systems-infrastructure":
+      projects = systemsInfrastructureProjects;
       break;
   }
 
@@ -336,6 +448,16 @@ const Projects = () => {
           >
             Assembly Projects
           </button>
+          <button
+            onClick={() => setActiveCategory("systems-infrastructure")}
+            className={`px-6 py-2 rounded-full ${
+              activeCategory === "systems-infrastructure"
+                ? "bg-secondary text-white"
+                : "bg-gray-800 text-gray-400 hover:text-secondary"
+            }`}
+          >
+            Systems & Infrastructure
+          </button>
         </div>
 
         <div className="space-y-24">
@@ -360,7 +482,7 @@ const Projects = () => {
                   <img
                     src={project.image}
                     alt={project.title}
-                    className="w-full h-[400px] object-cover rounded-lg"
+                    className="w-full h-[500px] object-cover rounded-lg"
                   />
                 </div>
               </div>

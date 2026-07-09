@@ -153,7 +153,15 @@ const skills: SkillCategory[] = [
         name: "NumPy",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg",
       },
-      { name: "Pandas" },
+      { 
+        name: "Pandas", 
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg", 
+      },
+      { 
+        name: "PyTorch",
+        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg",
+      },
+      { name: "MLflow" },
     ],
   },
   {

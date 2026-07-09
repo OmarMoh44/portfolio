@@ -22,11 +22,10 @@ const About = () => {
             <div>
               <p className="text-gray-400 mb-4">
                 <ul>
-                  <li className="mb-2">Computer Engineering student at Cairo University.</li>
-                  <li className="mb-2">Passionate about building secure and efficient web applications.</li>
-                  <li className="mb-2">Gained expertise through intensive training in modern web technologies, collaborative development, machine learning, and deep learning.</li>
-                  <li className="mb-2">Started with backend focus.</li>
-                  <li className="mb-2">Expanded skills to include data preprocessing and full-stack development.</li>
+                  <li className="mb-2">Computer Engineering graduate at Cairo University.</li>
+                  <li className="mb-2">Passionate about building secure, scalable, and efficient software applications.</li>
+                  <li className="mb-2">Built a strong foundation in modern web development, collaborative software engineering, machine learning, deep learning, and systems programming.</li>
+                  <li className="mb-2">Continuously expanding expertise in backend engineering, data preprocessing, and full-stack development while developing practical solutions to real-world problems.</li>
                 </ul>
               </p>
             </div>
